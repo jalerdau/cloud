@@ -602,7 +602,12 @@
     "allShares": "모든 주식",
     "playPause": "재생/일시정지",
     "clearSelection": "선택 항목 지우기",
-    "interval": "간격{suffix}"
+    "interval": "간격{suffix}",
+    "transcode": "트랜스코딩{suffix}",
+    "native": "원어민{suffix}",
+    "quality": "품질{suffix}",
+    "balanced": "균형 잡힌{suffix}",
+    "dataSaver": "데이터 절약 모드{suffix}"
   },
   "access": {
     "rules": "액세스 규칙",
@@ -683,8 +688,6 @@
     "customTheme": "테마 선택",
     "showSelectMultiple": "데스크톱의 컨텍스트 메뉴에서 여러 개 선택 표시",
     "showSelectMultipleDescription": "기본적으로 데스크톱 컨텍스트 메뉴에는 모바일처럼 '여러 개 선택' 옵션이 없습니다. 이 옵션은 항상 컨텍스트 메뉴에 표시됩니다.",
-    "defaultMediaPlayer": "브라우저의 기본 미디어 플레이어 사용",
-    "defaultMediaPlayerDescription": "비디오 및 오디오 파일은 FileBrowser에 포함된 'vue-plyr' 미디어 플레이어가 아닌 브라우저의 기본 미디어 플레이어를 사용하세요.",
     "debugOfficeEditor": "Office 디버그 모드만 사용",
     "debugOfficeEditorDescription": "OnlyOffice 편집기에서 추가 정보가 포함된 디버그 팝업을 표시합니다.",
     "fileViewerOptions": "파일 뷰어 옵션",
@@ -743,7 +746,13 @@
     "toggleLyrics": "가사 토글",
     "closePanel": "패널 닫기",
     "openPanel": "패널 열기",
-    "visualizer": "시각화 도구"
+    "visualizer": "시각화 도구",
+    "transcodeUnsupportedFormat": "사용 중인 브라우저에서는 이 동영상 형식을 지원하지 않습니다.",
+    "transcodeUserLimitReached": "트랜스코딩 한도에 도달했습니다. 이미 진행 중인 트랜스코딩 세션이 있습니다:",
+    "transcodeSystemLimitReached": "서버 트랜스코드 한도에 도달했습니다({limit} 개 동시 처리). 세션이 종료되면 다시 시도해 주세요.",
+    "transcodeActiveSessions": "진행 중인 트랜스코딩:",
+    "transcodeLoading": "트랜스코드 스트림 준비",
+    "transcodeTimeout": "트랜스코딩 시간 초과. 다시 시도하거나 파일을 다운로드하세요."
   },
   "fileSizeAnalyzer": {
     "title": "파일 크기 분석기",

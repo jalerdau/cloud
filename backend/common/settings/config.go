@@ -28,8 +28,25 @@ import (
 var Config Settings
 
 const (
-	generatorPath = "/relative/or/absolute/path"
+	generatorPath           = "/relative/or/absolute/path"
+	defaultTranscodePreset  = "veryfast"
 )
+
+var validTranscodePresets = []string{
+	"ultrafast", "veryfast", "fast", "medium",
+}
+
+func normalizeTranscodePreset(preset string) string {
+	preset = strings.ToLower(strings.TrimSpace(preset))
+	if preset == "" {
+		return defaultTranscodePreset
+	}
+	if slices.Contains(validTranscodePresets, preset) {
+		return preset
+	}
+	logger.Warningf("invalid transcode preset %q; using %q", preset, defaultTranscodePreset)
+	return defaultTranscodePreset
+}
 
 func Initialize(configFile string) {
 	err := loadConfigWithDefaults(configFile, false)
@@ -336,6 +353,14 @@ func setupMedia(generate bool) {
 		Config.Integrations.Media.Convert.VideoPreview[k] = v
 	}
 
+	if Config.Integrations.Media.Transcode.MaxConcurrent < 1 {
+		Config.Integrations.Media.Transcode.MaxConcurrent = 2
+	}
+	Config.Integrations.Media.Transcode.Preset = normalizeTranscodePreset(Config.Integrations.Media.Transcode.Preset)
+	if Config.Integrations.Media.Transcode.MaxResolution < 1 {
+		Config.Integrations.Media.Transcode.MaxResolution = 1080
+	}
+
 	// Resolve exiftool path once at startup: validate user path or discover via PATH
 	if Config.Integrations.Media.ExiftoolPath != "" && !generate {
 		if err := exec.Command(Config.Integrations.Media.ExiftoolPath, "-ver").Run(); err != nil {
@@ -600,12 +625,6 @@ func migrateUserDefaults() {
 		ud.Sidebar.DisableHideOnPreview = ud.Preview.DisableHideSidebar
 		hasOldFields = true
 		logger.Warning("userDefaults: migrating deprecated field 'preview.disableHideSidebar' to 'sidebar.disableHideOnPreview'")
-	}
-
-	if !ud.FileViewer.DefaultMediaPlayer && ud.Preview.DefaultMediaPlayer {
-		ud.FileViewer.DefaultMediaPlayer = ud.Preview.DefaultMediaPlayer
-		hasOldFields = true
-		logger.Warning("userDefaults: migrating deprecated field 'preview.defaultMediaPlayer' to 'fileViewer.defaultMediaPlayer'")
 	}
 
 	if isUnsetBoolPtr(ud.FileViewer.AutoplayMedia) && ud.Preview.AutoplayMedia {
@@ -1123,7 +1142,6 @@ func SetDefaults(generate bool) Settings {
 				DisableOnlyOfficeExt:    ".md .txt .pdf .html .xml",
 				PreferEditorForMarkdown: false,
 				DebugOffice:             false,
-				DefaultMediaPlayer:      false,
 			},
 			Search: UserDefaultsSearch{
 				DisableOptions: false,
@@ -1166,6 +1184,9 @@ func SetDefaults(generate bool) Settings {
 	for _, t := range AllVideoPreviewTypes {
 		s.Integrations.Media.Convert.VideoPreview[t] = boolPtr(true)
 	}
+	s.Integrations.Media.Transcode.MaxConcurrent = 2
+	s.Integrations.Media.Transcode.Preset = defaultTranscodePreset
+	s.Integrations.Media.Transcode.MaxResolution = 1080
 	return s
 }
 

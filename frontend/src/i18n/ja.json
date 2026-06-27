@@ -602,7 +602,12 @@
     "allShares": "すべての株式",
     "playPause": "再生／一時停止",
     "clearSelection": "選択を解除",
-    "interval": "間隔{suffix}"
+    "interval": "間隔{suffix}",
+    "transcode": "トランスコード{suffix}",
+    "native": "ネイティブ{suffix}",
+    "quality": "品質{suffix}",
+    "balanced": "バランスが取れている{suffix}",
+    "dataSaver": "データセーバー{suffix}"
   },
   "access": {
     "rules": "アクセスルール",
@@ -683,8 +688,6 @@
     "customTheme": "テーマを選択",
     "showSelectMultiple": "デスクトップのコンテキストメニューに複数選択を表示する",
     "showSelectMultipleDescription": "デフォルトでは、デスクトップのコンテキストメニューには、モバイルのような「複数選択」オプションはありません。このオプションを有効にすると常にコンテキストメニューに表示されます。",
-    "defaultMediaPlayer": "ブラウザのネイティブメディアプレーヤーを使用する",
-    "defaultMediaPlayerDescription": "動画や音声ファイルには、File Browserに含まれる「vue-plyr」メディアプレーヤーではなく、ブラウザのネイティブメディアプレーヤーを使用します。",
     "debugOfficeEditor": "OnlyOfficeデバッグモードを有効にする",
     "debugOfficeEditorDescription": "OnlyOfficeエディタに追加情報のデバッグポップアップを表示します。",
     "fileViewerOptions": "ファイルビューアオプション",
@@ -743,7 +746,13 @@
     "toggleLyrics": "歌詞の表示切り替え",
     "closePanel": "パネルを閉じる",
     "openPanel": "パネルを開く",
-    "visualizer": "ビジュアライザー"
+    "visualizer": "ビジュアライザー",
+    "transcodeUnsupportedFormat": "お使いのブラウザでは、この動画形式はサポートされていません。",
+    "transcodeUserLimitReached": "トランスコードの制限に達しました。すでにアクティブなトランスコードセッションがあります：",
+    "transcodeSystemLimitReached": "サーバーのトランスコード制限に達しました（{limit} の同時処理）。セッションが終了したら、再度お試しください。",
+    "transcodeActiveSessions": "進行中のトランスコード：",
+    "transcodeLoading": "トランスコードストリームの準備",
+    "transcodeTimeout": "トランスコードの処理がタイムアウトしました。もう一度試すか、ファイルをダウンロードしてください。"
   },
   "fileSizeAnalyzer": {
     "title": "ファイル・サイズ・アナライザー",

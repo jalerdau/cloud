@@ -602,7 +602,12 @@
     "allShares": "Wszystkie akcje",
     "playPause": "Odtwarzaj/Wstrzymaj",
     "clearSelection": "Wyczyść wybór",
-    "interval": "Przedział{suffix}"
+    "interval": "Przedział{suffix}",
+    "transcode": "Transkodowanie{suffix}",
+    "native": "Rodzimy{suffix}",
+    "quality": "Jakość{suffix}",
+    "balanced": "Zrównoważony{suffix}",
+    "dataSaver": "Oszczędzanie danych{suffix}"
   },
   "access": {
     "rules": "Zasady dostępu",
@@ -683,8 +688,6 @@
     "customTheme": "Wybierz motyw",
     "showSelectMultiple": "Wyświetlanie wyboru wielokrotnego w menu kontekstowym na pulpicie",
     "showSelectMultipleDescription": "Domyślnie menu kontekstowe pulpitu nie ma opcji \"wybierz wiele\", tak jak w przypadku urządzeń mobilnych. Opcja ta jest zawsze widoczna w menu kontekstowym.",
-    "defaultMediaPlayer": "Użyj natywnego odtwarzacza multimediów w przeglądarce",
-    "defaultMediaPlayerDescription": "Do odtwarzania plików wideo i audio należy używać natywnego odtwarzacza multimediów przeglądarki, a nie dołączonego do FileBrowser odtwarzacza multimediów \"vue-plyr\".",
     "debugOfficeEditor": "Włącz tryb debugowania OnlyOffice",
     "debugOfficeEditorDescription": "Wyświetla wyskakujące okienko debugowania z dodatkowymi informacjami w edytorze OnlyOffice.",
     "fileViewerOptions": "Opcje przeglądarki plików",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Przełącz tekst",
     "closePanel": "Zamknij panel",
     "openPanel": "Otwórz panel",
-    "visualizer": "Wizualizator"
+    "visualizer": "Wizualizator",
+    "transcodeUnsupportedFormat": "Ten format wideo nie jest obsługiwany przez Twoją przeglądarkę.",
+    "transcodeUserLimitReached": "Osiągnięto limit transkodowania. Masz już aktywną sesję transkodowania:",
+    "transcodeSystemLimitReached": "Osiągnięto limit transkodowania serwera ({limit} jednocześnie). Spróbuj ponownie po zakończeniu sesji.",
+    "transcodeActiveSessions": "Aktywne transkodowania:",
+    "transcodeLoading": "Przygotowywanie strumienia do transkodowania",
+    "transcodeTimeout": "Przekroczono limit czasu transkodowania. Spróbuj ponownie lub pobierz plik."
   },
   "fileSizeAnalyzer": {
     "title": "Analizator rozmiaru plików",

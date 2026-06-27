@@ -836,9 +836,8 @@ export function getStreamURL(source, path, streamToken) {
       source: source,
       file: path,
       streamToken: streamToken,
-      sessionId: state.sessionId,
     }
-    const apiPath = getApiPath('resources/stream', params)
+    const apiPath = getApiPath('media/stream', params)
     return window.origin + apiPath
   } catch (err) {
     notify.showError(err.message || 'Error getting stream URL')
@@ -846,21 +845,115 @@ export function getStreamURL(source, path, streamToken) {
   }
 }
 
-/**
- * Stream URL for inline viewing. Requires streamToken; returns null when unavailable
- * so callers do not fall back to metered /download URLs.
- * Pass allowDownloadFallback=true only for HTML sibling assets without tokens.
- */
-export function getViewURL(source, path, streamToken, shareInfo = null, allowDownloadFallback = false) {
-  if (streamToken) {
-    if (shareInfo) {
-      return getStreamURLPublic(shareInfo, [path], streamToken)
+export function getTranscodeURL(source, path, streamToken) {
+  if (!streamToken) {
+    throw new Error('stream token required')
+  }
+  if (!source) {
+    throw new Error('no source provided')
+  }
+  try {
+    const params = {
+      source: source,
+      file: path,
+      streamToken: streamToken,
     }
-    return getStreamURL(source, path, streamToken)
+    const apiPath = getApiPath('media/transcode', params)
+    return window.origin + apiPath
+  } catch (err) {
+    notify.showError(err.message || 'Error getting transcode URL')
+    throw err
   }
-  if (!allowDownloadFallback) {
-    return null
+}
+
+export function getTranscodeHLSPlaylistURL(source, path, streamToken, { profile = 'quality' } = {}) {
+  if (!streamToken) {
+    throw new Error('stream token required')
   }
+  if (!source) {
+    throw new Error('no source provided')
+  }
+  try {
+    const params = {
+      source: source,
+      file: path,
+      streamToken: streamToken,
+    }
+    if (profile === 'optimized' || profile === 'quality' || profile === 'datasaver') {
+      params.profile = profile
+    }
+    const apiPath = getApiPath('media/transcode/hls/playlist.m3u8', params)
+    return window.origin + apiPath
+  } catch (err) {
+    notify.showError(err.message || 'Error getting transcode HLS URL')
+    throw err
+  }
+}
+
+export async function releaseTranscodeSession(source, path) {
+  if (!source) {
+    return
+  }
+  try {
+    const params = { source, file: path }
+    const apiPath = getApiPath('media/transcode/sessions', params)
+    await fetchURL(apiPath, { method: 'DELETE' })
+  } catch (err) {
+    console.warn('Failed to release transcode session:', err)
+  }
+}
+
+/** Clears all active transcode sessions for the current user on the given source. */
+export async function releaseAllTranscodeSessions(source, { keepalive = false } = {}) {
+  if (!source) {
+    return
+  }
+  try {
+    const apiPath = getApiPath('media/transcode/sessions', { source })
+    await fetchURL(apiPath, { method: 'DELETE', keepalive })
+  } catch (err) {
+    if (!keepalive) {
+      console.warn('Failed to release transcode sessions:', err)
+    }
+  }
+}
+
+export async function fetchTranscodeSessions(source, path, { all = false } = {}) {
+  if (!source) {
+    throw new Error('no source provided')
+  }
+  try {
+    const params = {
+      source,
+      file: path,
+      ...(all && { all: 'true' }),
+    }
+    const apiPath = getApiPath('media/transcode/sessions', params)
+    const res = await fetchURL(apiPath)
+    return res.json()
+  } catch (err) {
+    notify.showError(err.message || 'Error fetching transcode sessions')
+    throw err
+  }
+}
+
+/**
+ * Media stream URL for inline audio/video playback. Requires streamToken.
+ */
+export function getViewURL(source, path, streamToken, shareInfo = null) {
+  if (!streamToken) {
+    throw new Error('stream token required for media playback')
+  }
+  if (shareInfo) {
+    return getStreamURLPublic(shareInfo, [path], streamToken)
+  }
+  return getStreamURL(source, path, streamToken)
+}
+
+/**
+ * Inline URL for non-media preview assets (HTML siblings, documents, images without preview).
+ */
+export function getInlineResourceURL(source, path, shareInfo = null) {
   if (shareInfo) {
     return getDownloadURLPublic(shareInfo, [path], true)
   }
@@ -890,7 +983,7 @@ export function getStreamURLPublic(share, files, streamToken) {
     streamToken: streamToken,
     sessionId: state.sessionId,
   }
-  const apiPath = getPublicApiPath('resources/stream', params)
+  const apiPath = getPublicApiPath('media/stream', params)
   return window.origin + apiPath
 }
 

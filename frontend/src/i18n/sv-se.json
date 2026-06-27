@@ -499,8 +499,6 @@
     "customTheme": "Välj ditt tema",
     "showSelectMultiple": "Visa markera flera i snabbmenyn på skrivbordet",
     "showSelectMultipleDescription": "Som standard har snabbmenyn på skrivbordet inte alternativet \"välj flera\" som på mobilen. Det här alternativet visas alltid i snabbmenyn.",
-    "defaultMediaPlayer": "Använd den inbyggda mediaspelaren i din webbläsare",
-    "defaultMediaPlayerDescription": "Använd webbläsarens inbyggda mediaspelare för video- och ljudfiler i stället för FileBrowsers medföljande \"vue-plyr\"-mediaspelare.",
     "debugOfficeEditor": "Aktivera OnlyOffice felsökningsläge",
     "debugOfficeEditorDescription": "Visa en debug-popup med ytterligare information i OnlyOffice-redigeraren.",
     "fileViewerOptions": "Alternativ för filvisare",
@@ -696,7 +694,12 @@
     "allShares": "Alla aktier",
     "playPause": "Spela upp/Paus",
     "clearSelection": "Rensa urvalet",
-    "interval": "Intervall{suffix}"
+    "interval": "Intervall{suffix}",
+    "transcode": "Omkodning{suffix}",
+    "native": "Infödd{suffix}",
+    "quality": "Kvalitet{suffix}",
+    "balanced": "Balanserad{suffix}",
+    "dataSaver": "Datasparefunktion{suffix}"
   },
   "access": {
     "rules": "Regler för åtkomst",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Visa/dölj text",
     "closePanel": "Stäng panel",
     "openPanel": "Öppna panel",
-    "visualizer": "Visualiserare"
+    "visualizer": "Visualiserare",
+    "transcodeUnsupportedFormat": "Detta videoformat stöds inte av din webbläsare.",
+    "transcodeUserLimitReached": "Gränsen för omkodning har nåtts. Du har redan en aktiv omkodningssession:",
+    "transcodeSystemLimitReached": "Gränsen för serveromkodning har nåtts ({limit} samtidigt). Försök igen när en session har avslutats.",
+    "transcodeActiveSessions": "Aktiva omkodningar:",
+    "transcodeLoading": "Förbereder transkodningsström",
+    "transcodeTimeout": "Omvandlingen har tagit för lång tid. Försök igen eller ladda ner filen."
   },
   "fileSizeAnalyzer": {
     "title": "Analysator för filstorlek",

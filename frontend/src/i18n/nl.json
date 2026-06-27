@@ -171,7 +171,12 @@
     "allShares": "Alle aandelen",
     "playPause": "Afspelen/Pauzeren",
     "clearSelection": "Selectie wissen",
-    "interval": "Interval{suffix}"
+    "interval": "Interval{suffix}",
+    "transcode": "Transcoderen{suffix}",
+    "native": "Inheems{suffix}",
+    "quality": "Kwaliteit{suffix}",
+    "balanced": "Evenwichtig{suffix}",
+    "dataSaver": "Databesparing{suffix}"
   },
   "buttons": {
     "copySuccess": "Gekopieerd naar klembord!",
@@ -500,8 +505,6 @@
     "previewFolderDescription": "Toon miniatuurvoorbeelden voor mappen met eerste onderliggende item als cover - of meerdere items als Bewegingsvoorbeelden is ingeschakeld.",
     "debugOfficeEditor": "OnlyOffice foutopsporingsmodus inschakelen",
     "debugOfficeEditorDescription": "Een foutopsporingspop-up weergeven met aanvullende informatie in de OnlyOffice-editor.",
-    "defaultMediaPlayer": "De ingebouwde mediaspeler van uw browser gebruiken",
-    "defaultMediaPlayerDescription": "Gebruik de eigen mediaspeler van uw browser voor video- en audiobestanden in plaats van de meegeleverde 'vue-plyr' mediaspeler van FileBrowser.",
     "showSelectMultiple": "Meervoudige selectie tonen in contextmenu op bureaublad",
     "showSelectMultipleDescription": "Standaard heeft het contextmenu op de desktop geen optie \"meerdere selecteren\" zoals mobiel. Deze optie wordt altijd weergegeven in het contextmenu.",
     "customTheme": "Kies uw thema",
@@ -752,7 +755,13 @@
     "toggleLyrics": "Songtekst in-/uitschakelen",
     "closePanel": "Paneel sluiten",
     "openPanel": "Paneel openen",
-    "visualizer": "Visualisator"
+    "visualizer": "Visualisator",
+    "transcodeUnsupportedFormat": "Dit videoformaat wordt niet ondersteund door je browser.",
+    "transcodeUserLimitReached": "De limiet voor transcoderen is bereikt. Je hebt al een actieve transcodersessie:",
+    "transcodeSystemLimitReached": "De limiet voor transcodering op de server is bereikt ({limit} gelijktijdig). Probeer het opnieuw zodra een sessie is beëindigd.",
+    "transcodeActiveSessions": "Actieve transcoderingen:",
+    "transcodeLoading": "Transcodestream voorbereiden",
+    "transcodeTimeout": "De transcodering is verlopen. Probeer het opnieuw of download het bestand."
   },
   "fileSizeAnalyzer": {
     "title": "Bestandsgrootte analyseren",

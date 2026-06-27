@@ -602,7 +602,12 @@
     "allShares": "Todos los enlaces",
     "playPause": "Reproducir/Pausar",
     "clearSelection": "Borrar selección",
-    "interval": "Intervalo{suffix}"
+    "interval": "Intervalo{suffix}",
+    "transcode": "Transcodificar{suffix}",
+    "native": "Nativo{suffix}",
+    "quality": "Calidad{suffix}",
+    "balanced": "Equilibrado{suffix}",
+    "dataSaver": "Ahorro de datos{suffix}"
   },
   "access": {
     "rules": "Reglas de acceso",
@@ -684,8 +689,6 @@
     "hideSidebarFileActions": "Ocultar el botón de acciones de archivo en el panel",
     "deleteWithoutConfirming": "Eliminar archivos sin mensaje de confirmación",
     "deleteWithoutConfirmingDescription": "Eliminar archivos sin mensaje de confirmación. Esto sólo funcionará si el archivo es un archivo multimedia.",
-    "defaultMediaPlayer": "Usar el reproductor multimedia nativo del navegador",
-    "defaultMediaPlayerDescription": "Usar el reproductor multimedia nativo de tu navegador para los archivos de vídeo y audio en lugar del reproductor multimedia incluido en FileBrowser Quantum.",
     "debugOfficeEditor": "Activar el modo de depuración de OnlyOffice",
     "debugOfficeEditorDescription": "Mostrar una ventana emergente de depuración con información adicional en el editor OnlyOffice.",
     "fileViewerOptions": "Opciones del visor de archivos",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Mostrar letras",
     "closePanel": "Cerrar panel",
     "openPanel": "Abrir panel",
-    "visualizer": "Visualizador"
+    "visualizer": "Visualizador",
+    "transcodeUnsupportedFormat": "Tu navegador no es compatible con este formato de vídeo.",
+    "transcodeUserLimitReached": "Se ha alcanzado el límite de transcodificación. Ya tienes una sesión de transcodificación activa:",
+    "transcodeSystemLimitReached": "Se ha alcanzado el límite de transcodificación del servidor ({limit} simultáneas). Inténtalo de nuevo cuando finalice una sesión.",
+    "transcodeActiveSessions": "Transcodificaciones activas:",
+    "transcodeLoading": "Preparación de la transmisión para la transcodificación",
+    "transcodeTimeout": "Se ha agotado el tiempo de espera de la transcodificación. Inténtalo de nuevo o descarga el archivo."
   },
   "fileSizeAnalyzer": {
     "title": "Analizador de espacio",

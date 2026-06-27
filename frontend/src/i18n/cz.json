@@ -354,8 +354,6 @@
     "customTheme": "Vyberte si téma",
     "showSelectMultiple": "Zobrazení výběru více položek v kontextové nabídce na ploše",
     "showSelectMultipleDescription": "Ve výchozím nastavení nemá kontextová nabídka na ploše možnost \"vybrat více\" jako v mobilním telefonu. Tato možnost se v kontextové nabídce zobrazuje vždy.",
-    "defaultMediaPlayer": "Použití nativního přehrávače médií v prohlížeči",
-    "defaultMediaPlayerDescription": "Pro video a zvukové soubory používejte nativní přehrávač médií prohlížeče, nikoli přehrávač médií vue-plyr, který je součástí aplikace FileBrowser.",
     "debugOfficeEditor": "Povolení režimu ladění OnlyOffice",
     "debugOfficeEditorDescription": "Zobrazení vyskakovacího okna pro ladění s dalšími informacemi v editoru OnlyOffice.",
     "fileViewerOptions": "Možnosti prohlížeče souborů",
@@ -696,7 +694,12 @@
     "allShares": "Všechny akcie",
     "playPause": "Přehrát/Pozastavit",
     "clearSelection": "Vymazat výběr",
-    "interval": "Interval{suffix}"
+    "interval": "Interval{suffix}",
+    "transcode": "Překódovat{suffix}",
+    "native": "Rodilý{suffix}",
+    "quality": "Kvalita{suffix}",
+    "balanced": "Vyvážený{suffix}",
+    "dataSaver": "Úspora dat{suffix}"
   },
   "access": {
     "rules": "Pravidla přístupu",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Přepnout text",
     "closePanel": "Zavřít panel",
     "openPanel": "Otevřít panel",
-    "visualizer": "Vizualizér"
+    "visualizer": "Vizualizér",
+    "transcodeUnsupportedFormat": "Váš prohlížeč tento formát videa nepodporuje.",
+    "transcodeUserLimitReached": "Byl dosažen limit překódování. Již máte aktivní relaci překódování:",
+    "transcodeSystemLimitReached": "Byl dosažen limit překódování na serveru ({limit} souběžných operací). Zkuste to znovu, až skončí některá relace.",
+    "transcodeActiveSessions": "Aktivní překódování:",
+    "transcodeLoading": "Příprava transkódovaného datového toku",
+    "transcodeTimeout": "Došlo k vypršení časového limitu při překódování. Zkuste to znovu nebo si soubor stáhněte."
   },
   "fileSizeAnalyzer": {
     "title": "Analyzátor velikosti souborů",

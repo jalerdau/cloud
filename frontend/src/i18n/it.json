@@ -171,7 +171,12 @@
     "allShares": "Tutte le azioni",
     "playPause": "Riproduci/Pausa",
     "clearSelection": "Deseleziona",
-    "interval": "Intervallo{suffix}"
+    "interval": "Intervallo{suffix}",
+    "transcode": "Transcodifica{suffix}",
+    "native": "Nativo{suffix}",
+    "quality": "Qualità{suffix}",
+    "balanced": "Equilibrato{suffix}",
+    "dataSaver": "Risparmio dati{suffix}"
   },
   "buttons": {
     "copySuccess": "Copiato negli appunti!",
@@ -500,8 +505,6 @@
     "previewFolderDescription": "Mostra l'anteprima delle cartelle usando il primo elemento interno come copertina.",
     "debugOfficeEditor": "Abilita modalità Debug OnlyOffice",
     "debugOfficeEditorDescription": "Mostra un popup di debug con informazioni aggiuntive nell'editor OnlyOffice.",
-    "defaultMediaPlayer": "Usa lettore multimediale nativo del browser",
-    "defaultMediaPlayerDescription": "Usa il player del browser invece di quello incluso 'vue-plyr'.",
     "showSelectMultiple": "Mostra 'Selezione multipla' nel menu contestuale desktop",
     "showSelectMultipleDescription": "Aggiunge l'opzione di selezione multipla anche su desktop.",
     "customTheme": "Scegli il tuo tema",
@@ -752,7 +755,13 @@
     "toggleLyrics": "Attiva/disattiva testo",
     "closePanel": "Chiudi pannello",
     "openPanel": "Apri pannello",
-    "visualizer": "Visualizzatore"
+    "visualizer": "Visualizzatore",
+    "transcodeUnsupportedFormat": "Questo formato video non è supportato dal tuo browser.",
+    "transcodeUserLimitReached": "Limite di transcodifica raggiunto. Hai già una sessione di transcodifica attiva:",
+    "transcodeSystemLimitReached": "Limite di transcodifica del server raggiunto ({limit} e in contemporanea). Riprovare al termine di una sessione.",
+    "transcodeActiveSessions": "Transcodifiche attive:",
+    "transcodeLoading": "Preparazione del flusso di transcodifica",
+    "transcodeTimeout": "La transcodifica ha superato il limite di tempo. Riprova oppure scarica il file."
   },
   "fileSizeAnalyzer": {
     "title": "Analizzatore Dimensioni File",

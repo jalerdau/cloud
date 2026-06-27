@@ -171,7 +171,12 @@
     "allShares": "All shares",
     "playPause": "Play/Pause",
     "clearSelection": "Clear selection",
-    "interval": "Interval{suffix}"
+    "interval": "Interval{suffix}",
+    "transcode": "Transcode{suffix}",
+    "native": "Native{suffix}",
+    "quality": "Quality{suffix}",
+    "balanced": "Balanced{suffix}",
+    "dataSaver": "Data Saver{suffix}"
   },
   "buttons": {
     "copySuccess": "Copied to clipboard!",
@@ -500,8 +505,6 @@
     "previewFolderDescription": "Show thumbnail previews for folders with first child item as cover -- or multiple items if motion preview is enabled.",
     "debugOfficeEditor": "Enable OnlyOffice Debug Mode",
     "debugOfficeEditorDescription": "Show a debug popup with additional information in the OnlyOffice editor.",
-    "defaultMediaPlayer": "Use your browser's native media player",
-    "defaultMediaPlayerDescription": "Use your browser's native media player for video and audio files rather than FileBrowser's included 'vue-plyr' media player.",
     "showSelectMultiple": "Show select multiple in context menu on desktop",
     "showSelectMultipleDescription": "By default, desktop context menu does not have \"select multiple\" option like mobile. This option always shows it in the context menu.",
     "customTheme": "Choose your theme",
@@ -765,6 +768,12 @@
     "toggleLyrics": "Toggle lyrics",
     "closePanel": "Close panel",
     "openPanel": "Open panel",
+    "transcodeUnsupportedFormat": "This video format is not supported by your browser.",
+    "transcodeUserLimitReached": "Transcode limit reached. You already have an active transcode session:",
+    "transcodeSystemLimitReached": "Server transcode limit reached ({limit} concurrent). Try again when a session finishes.",
+    "transcodeActiveSessions": "Active transcodes:",
+    "transcodeLoading": "Preparing transcode stream",
+    "transcodeTimeout": "Transcode timed out. Try again or download the file.",
     "visualizer": "Visualizer"
   },
   "fileSizeAnalyzer": {

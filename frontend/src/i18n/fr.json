@@ -602,7 +602,12 @@
     "allShares": "Toutes les actions",
     "playPause": "Lecture/Pause",
     "clearSelection": "Effacer la sélection",
-    "interval": "Intervalle{suffix}"
+    "interval": "Intervalle{suffix}",
+    "transcode": "Transcodage{suffix}",
+    "native": "Natif{suffix}",
+    "quality": "Qualité{suffix}",
+    "balanced": "Équilibré{suffix}",
+    "dataSaver": "Économiseur de données{suffix}"
   },
   "access": {
     "rules": "Règles d'accès",
@@ -683,8 +688,6 @@
     "customTheme": "Choisissez votre thème",
     "showSelectMultiple": "Afficher la sélection multiple dans le menu contextuel sur le bureau",
     "showSelectMultipleDescription": "Par défaut, le menu contextuel de l'ordinateur de bureau n'a pas l'option \"sélectionner plusieurs\" comme celui de l'ordinateur mobile. Cette option apparaît toujours dans le menu contextuel.",
-    "defaultMediaPlayer": "Utilisez le lecteur multimédia natif de votre navigateur",
-    "defaultMediaPlayerDescription": "Utilisez le lecteur multimédia natif de votre navigateur pour les fichiers vidéo et audio plutôt que le lecteur multimédia \"vue-plyr\" inclus dans FileBrowser.",
     "debugOfficeEditor": "Activer le mode de débogage d'OnlyOffice",
     "debugOfficeEditorDescription": "Afficher une fenêtre de débogage avec des informations supplémentaires dans l'éditeur OnlyOffice.",
     "fileViewerOptions": "Options de visualisation des fichiers",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Afficher/Masquer les paroles",
     "closePanel": "Fermer le panneau",
     "openPanel": "Ouvrir le panneau",
-    "visualizer": "Visualiseur"
+    "visualizer": "Visualiseur",
+    "transcodeUnsupportedFormat": "Ce format vidéo n'est pas pris en charge par votre navigateur.",
+    "transcodeUserLimitReached": "Limite de transcodage atteinte. Vous avez déjà une session de transcodage en cours :",
+    "transcodeSystemLimitReached": "Limite de transcodage du serveur atteinte ({limit} s simultanées). Veuillez réessayer une fois qu'une session sera terminée.",
+    "transcodeActiveSessions": "Transcodages en cours :",
+    "transcodeLoading": "Préparation du flux de transcodage",
+    "transcodeTimeout": "Le transcodage a dépassé le délai d'attente. Veuillez réessayer ou télécharger le fichier."
   },
   "fileSizeAnalyzer": {
     "title": "Analyseur de taille de fichier",

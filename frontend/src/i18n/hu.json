@@ -602,7 +602,12 @@
     "allShares": "Minden részvény",
     "playPause": "Lejátszás/Szünet",
     "clearSelection": "Kiválasztás törlése",
-    "interval": "Intervallum{suffix}"
+    "interval": "Intervallum{suffix}",
+    "transcode": "Átkódolás{suffix}",
+    "native": "Eredeti{suffix}",
+    "quality": "Minőség{suffix}",
+    "balanced": "Kiegyensúlyozott{suffix}",
+    "dataSaver": "Adatmegtakarítás{suffix}"
   },
   "access": {
     "rules": "Hozzáférési szabályok",
@@ -683,8 +688,6 @@
     "customTheme": "Válasszon témát",
     "showSelectMultiple": "Többszörös kijelölés megjelenítése az asztali kontextusmenüben",
     "showSelectMultipleDescription": "Alapértelmezés szerint az asztali kontextusmenü nem rendelkezik a \"többszörös kiválasztás\" opcióval, mint a mobilon. Ez az opció mindig megjelenik a kontextusmenüben.",
-    "defaultMediaPlayer": "Használja a böngésző natív médialejátszóját",
-    "defaultMediaPlayerDescription": "Használja a böngésző natív médialejátszóját a videó- és hangfájlokhoz, nem pedig a FileBrowser mellékelt \"vue-plyr\" médialejátszóját.",
     "debugOfficeEditor": "OnlyOffice hibakeresési mód engedélyezése",
     "debugOfficeEditorDescription": "További információkat tartalmazó hibakeresési felugró ablak megjelenítése az OnlyOffice szerkesztőben.",
     "fileViewerOptions": "Fájlnéző beállításai",
@@ -743,7 +746,13 @@
     "toggleLyrics": "Dalszöveg be/ki",
     "closePanel": "Panel bezárása",
     "openPanel": "Panel megnyitása",
-    "visualizer": "Vizualizátor"
+    "visualizer": "Vizualizátor",
+    "transcodeUnsupportedFormat": "A böngésződ nem támogatja ezt a videóformátumot.",
+    "transcodeUserLimitReached": "Elérte a transzkódolási korlátot. Már van egy aktív transzkódolási munkamenete:",
+    "transcodeSystemLimitReached": "Elérte a szerver átkódolási korlátját ({limit} párhuzamos folyamat). Kérjük, próbálja meg újra, miután egy munkamenet befejeződött.",
+    "transcodeActiveSessions": "Aktív átkódolások:",
+    "transcodeLoading": "A transzkódolt adatfolyam előkészítése",
+    "transcodeTimeout": "A transzkódolás időtúllépése történt. Próbálja meg újra, vagy töltse le a fájlt."
   },
   "fileSizeAnalyzer": {
     "title": "Fájlméret elemző",
